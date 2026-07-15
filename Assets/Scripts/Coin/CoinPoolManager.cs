@@ -9,11 +9,23 @@ namespace SpartaDefense.Coins
 {
     public sealed class CoinPoolManager : GenericPoolManager<CoinPickup, CoinType>
     {
+        public static CoinPoolManager Instance { get; private set; }
+
         [SerializeField] private MoneyManager moneyManager;
         [SerializeField] private List<CoinPoolEntry> coinPools = new List<CoinPoolEntry>();
 
         private void Awake()
         {
+            if (Instance == null)
+            {
+                Instance = this;
+            }
+            else if (Instance != this)
+            {
+                Destroy(gameObject);
+                return;
+            }
+
             poolParent = transform;
 
             foreach (CoinPoolEntry entry in coinPools)
@@ -26,6 +38,35 @@ namespace SpartaDefense.Coins
                 GetOrCreatePool(entry.Type, entry.Prefab, entry.InitialSize);
             }
         }
+
+        private void OnDestroy()
+        {
+            if (Instance == this)
+            {
+                Instance = null;
+            }
+        }
+
+#if UNITY_EDITOR
+        /// <summary>
+        /// Test seam allowing editor-mode integration tests to configure the Singleton instance
+        /// and initialize pools without entering Play Mode.
+        /// </summary>
+        public static void SetInstanceForTesting(CoinPoolManager instance)
+        {
+            Instance = instance;
+            if (instance != null)
+            {
+                instance.poolParent = instance.transform;
+                instance.ClearAllPools();
+                foreach (CoinPoolEntry entry in instance.coinPools)
+                {
+                    if (entry.Prefab == null) continue;
+                    instance.GetOrCreatePool(entry.Type, entry.Prefab, entry.InitialSize);
+                }
+            }
+        }
+#endif
 
         public void SpawnCoin(CoinType coinType, Vector2 position)
         {

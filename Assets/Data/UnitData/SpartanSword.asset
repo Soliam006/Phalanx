@@ -9,21 +9,21 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e2c50dd90c5055346a360d86aad3c4c6, type: 3}
+  m_Script: {fileID: 11500000, guid: cc9c0815d02e53c4c8cd533d712a6066, type: 3}
   m_Name: SpartanSword
-  m_EditorClassIdentifier: Assembly-CSharp::SpartanData
-  ID: SpartanSword
-  Nombre: Swordsman
-  Descripcion: A swordsman is a disciplined melee fighter who blends precision, agility,
+  m_EditorClassIdentifier: Assembly-CSharp::SpartaDefense.Units.UnitData
+  id: SpartanSword
+  displayName: Swordsman
+  description: A swordsman is a disciplined melee fighter who blends precision, agility,
     and lethal blade technique to control the battlefield.
-  Icono: {fileID: 275500340324113356, guid: c151bb177d7adbf40bc0aba77166d657, type: 3}
-  Cost: 50
-  Tipo: 1
-  RechargeTime: 10
-  NivelRequerido: 1
-  MaxHealth: 0
-  AttackDamage: 10
-  AttackSpeed: 2
-  AttackRange: 1
-  AcumulacionMax: 8
-  Cantidad: 1
+  icon: {fileID: 275500340324113356, guid: c151bb177d7adbf40bc0aba77166d657, type: 3}
+  prefab: {fileID: 6443221913593144160, guid: 8ce3e888ec85560419a5ef3dc715e5da, type: 3}
+  cost: 50
+  rechargeTime: 1
+  unitType: 1
+  attackMode: 0
+  projectileType: 0
+  maxHealth: 100
+  attackDamage: 60
+  attackInterval: 2
+  attackRange: 1.5

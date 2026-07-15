@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63e8d809a399d7948a2d5f36343eb68d, type: 3}
+  m_Name: Wave2
+  m_EditorClassIdentifier: Assembly-CSharp::SpartaDefense.Waves.WaveData
+  waveName: Wave 2 (Final Boss)
+  isBossWave: 1
+  spawns:
+  - enemyData: {fileID: 11400000, guid: 792c484e06225b144914a205c312edee, type: 2}
+    lane: -1
+    spawnDelay: 0
+  - enemyData: {fileID: 11400000, guid: 1f07cb2b70893494997612ceb64e8c60, type: 2}
+    lane: -1
+    spawnDelay: 3
+  - enemyData: {fileID: 11400000, guid: 6ab86074eb98e824f8e6cc8193f82723, type: 2}
+    lane: 2
+    spawnDelay: 6

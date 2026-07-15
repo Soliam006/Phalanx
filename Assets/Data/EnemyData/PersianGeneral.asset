@@ -14,11 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ScriptableObjects.EnemyData
   displayName: Persian General
   id: PersianGeneral
-  prefab: {fileID: 0}
+  prefab: {fileID: 106790309730004595, guid: f6f48ded1357ce645bd247da7d7affef, type: 3}
   maxHealth: 500
   speed: 3
   attackDamage: 20
   attackSpeed: 5
+  attackRange: 1
   rewardType: 2
   isBoss: 1
   moralePenaltyOnBossDeath: 0

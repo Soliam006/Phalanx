@@ -14,11 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ScriptableObjects.EnemyData
   displayName: Cursed Spartan
   id: CursedSpartan
-  prefab: {fileID: 0}
+  prefab: {fileID: 7978502275961550335, guid: 268ab9bf6acde6045a46b5bd2f90cb9e, type: 3}
   maxHealth: 110
   speed: 4
   attackDamage: 15
   attackSpeed: 3
+  attackRange: 0.8
   rewardType: 1
   isBoss: 0
   moralePenaltyOnBossDeath: 0.2

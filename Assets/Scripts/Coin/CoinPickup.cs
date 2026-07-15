@@ -29,7 +29,10 @@ namespace SpartaDefense.Coins
 
         private void OnMouseDown()
         {
-            animator?.SetTrigger("Collect");
+            if (animator != null)
+            {
+                animator.SetTrigger("Collect");
+            }
             OnCollected?.Invoke(this);
         }
 
@@ -39,7 +42,10 @@ namespace SpartaDefense.Coins
             Value = value;
             transform.position = position;
             _despawnTime = Time.time + lifetime;
-            animator?.SetTrigger("Spawn");
+            if (animator != null)
+            {
+                animator.SetTrigger("Spawn");
+            }
         }
 
         public void OnSpawned()

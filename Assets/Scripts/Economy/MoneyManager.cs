@@ -5,7 +5,7 @@ namespace SpartaDefense.Economy
 {
     public sealed class MoneyManager : MonoBehaviour
     {
-        [SerializeField, Min(0)] private int startingMoney = 100;
+        [SerializeField, Min(0)] private int startingMoney = 150;
 
         public event Action<int> OnMoneyChanged;
 

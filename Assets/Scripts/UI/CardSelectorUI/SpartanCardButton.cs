@@ -1,5 +1,7 @@
 using System.Collections;
 using SpartaDefense.Economy;
+using SpartaDefense.Gameplay;
+using SpartaDefense.Units;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -7,8 +9,9 @@ using UnityEngine.UI;
 [RequireComponent(typeof(Button))]
 public sealed class SpartanCardButton : MonoBehaviour
 {
-    [SerializeField] private SpartanData slotPrefab;
+    [SerializeField] private UnitData slotPrefab;
     [SerializeField] private MoneyManager moneyManager;
+    [SerializeField] private PlacementManager placementController;
     [SerializeField] private Image icon;
     [SerializeField] private Image cooldownFill;
     [SerializeField] private TMP_Text costText;
@@ -20,7 +23,7 @@ public sealed class SpartanCardButton : MonoBehaviour
     private void Awake()
     {
         _button = GetComponent<Button>();
-        icon.sprite = slotPrefab.Icono;
+        icon.sprite = slotPrefab.Icon;
         costText.text = slotPrefab.Cost.ToString();
     }
 
@@ -28,6 +31,7 @@ public sealed class SpartanCardButton : MonoBehaviour
     {
         _button.onClick.AddListener(HandleClick);
         moneyManager.OnMoneyChanged += HandleMoneyChanged;
+        placementController.OnUnitPlaced += HandleUnitPlaced;
         HandleMoneyChanged(moneyManager.CurrentMoney);
     }
 
@@ -35,7 +39,8 @@ public sealed class SpartanCardButton : MonoBehaviour
     {
         _button.onClick.RemoveListener(HandleClick);
         moneyManager.OnMoneyChanged -= HandleMoneyChanged;
-        
+        placementController.OnUnitPlaced -= HandleUnitPlaced;
+
         if (_cooldownCoroutine != null)
         {
             StopCoroutine(_cooldownCoroutine);
@@ -50,10 +55,11 @@ public sealed class SpartanCardButton : MonoBehaviour
             return;
         }
 
-        //placementController.SelectUnit(slotPrefab);
+        // Arm this unit for click-to-place; the cooldown starts only once it is actually placed.
+        placementController.SelectUnit(slotPrefab);
     }
 
-    private void HandleUnitPlaced(SpartanData placedslotPrefab)
+    private void HandleUnitPlaced(UnitData placedslotPrefab)
     {
         if (placedslotPrefab == slotPrefab)
         {

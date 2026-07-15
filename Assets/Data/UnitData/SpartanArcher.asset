@@ -9,22 +9,22 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e2c50dd90c5055346a360d86aad3c4c6, type: 3}
+  m_Script: {fileID: 11500000, guid: cc9c0815d02e53c4c8cd533d712a6066, type: 3}
   m_Name: SpartanArcher
-  m_EditorClassIdentifier: Assembly-CSharp::SpartanData
-  ID: SpartanArcher
-  Nombre: Archer
-  Descripcion: "A skilled archer who excels at long\u2011range combat, striking enemies
+  m_EditorClassIdentifier: Assembly-CSharp::SpartaDefense.Units.UnitData
+  id: SpartanArcher
+  displayName: Archer
+  description: "A skilled archer who excels at long\u2011range combat, striking enemies
     before they can get close. His sharp eyes track movement with uncanny precision,
     and his steady hands deliver accurate shots even under pressure."
-  Icono: {fileID: -4056381719736640259, guid: ca242a0d5df9b39439fd95bbc2056590, type: 3}
-  Cost: 120
-  Tipo: 0
-  RechargeTime: 15
-  NivelRequerido: 2
-  MaxHealth: 120
-  AttackDamage: 20
-  AttackSpeed: 3
-  AttackRange: 5
-  AcumulacionMax: 5
-  Cantidad: 1
+  icon: {fileID: -4056381719736640259, guid: ca242a0d5df9b39439fd95bbc2056590, type: 3}
+  prefab: {fileID: 6188409208864154273, guid: 76d1ac72dfb5aef43ab8c16fe88f7005, type: 3}
+  cost: 120
+  rechargeTime: 15
+  unitType: 0
+  attackMode: 1
+  projectileType: 0
+  maxHealth: 120
+  attackDamage: 20
+  attackInterval: 3
+  attackRange: 5

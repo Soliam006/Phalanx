@@ -9,22 +9,22 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e2c50dd90c5055346a360d86aad3c4c6, type: 3}
+  m_Script: {fileID: 11500000, guid: cc9c0815d02e53c4c8cd533d712a6066, type: 3}
   m_Name: SpartanShield
-  m_EditorClassIdentifier: Assembly-CSharp::SpartanData
-  ID: SpartanShield
-  Nombre: Squire
-  Descripcion: A squire in training, eager to prove himself on the battlefield. He
+  m_EditorClassIdentifier: Assembly-CSharp::SpartaDefense.Units.UnitData
+  id: SpartanShield
+  displayName: Squire
+  description: A squire in training, eager to prove himself on the battlefield. He
     carries basic gear, assists swordsmans in combat, and often steps into danger
     to protect his allies.
-  Icono: {fileID: 1277622179755575487, guid: 74d7c7f696a2fc547ae78d7638267f72, type: 3}
-  Cost: 50
-  Tipo: 2
-  RechargeTime: 30
-  NivelRequerido: 2
-  MaxHealth: 200
-  AttackDamage: 15
-  AttackSpeed: 5
-  AttackRange: 1
-  AcumulacionMax: 2
-  Cantidad: 1
+  icon: {fileID: 1277622179755575487, guid: 74d7c7f696a2fc547ae78d7638267f72, type: 3}
+  prefab: {fileID: 300796864136226606, guid: 9052dba45a11b9e4eaf2487e456d1d39, type: 3}
+  cost: 50
+  rechargeTime: 30
+  unitType: 2
+  attackMode: 0
+  projectileType: 0
+  maxHealth: 200
+  attackDamage: 15
+  attackInterval: 5
+  attackRange: 1.5

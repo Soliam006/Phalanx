@@ -14,11 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ScriptableObjects.EnemyData
   displayName: Persa
   id: PersaEnemy
-  prefab: {fileID: 0}
+  prefab: {fileID: 7125236832052714134, guid: bf03955c1caabb54095094ee87410a68, type: 3}
   maxHealth: 60
   speed: 3
   attackDamage: 9
-  attackSpeed: 2.5
+  attackSpeed: 0.3
+  attackRange: 0.8
   rewardType: 0
   isBoss: 0
   moralePenaltyOnBossDeath: 0.5
