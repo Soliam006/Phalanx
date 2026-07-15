@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2c50dd90c5055346a360d86aad3c4c6, type: 3}
+  m_Name: SpartanShield
+  m_EditorClassIdentifier: Assembly-CSharp::SpartanData
+  ID: SpartanShield
+  Nombre: Squire
+  Descripcion: A squire in training, eager to prove himself on the battlefield. He
+    carries basic gear, assists swordsmans in combat, and often steps into danger
+    to protect his allies.
+  Icono: {fileID: 1277622179755575487, guid: 74d7c7f696a2fc547ae78d7638267f72, type: 3}
+  Cost: 50
+  Tipo: 2
+  RechargeTime: 30
+  NivelRequerido: 2
+  MaxHealth: 200
+  AttackDamage: 15
+  AttackSpeed: 5
+  AttackRange: 1
+  AcumulacionMax: 2
+  Cantidad: 1

@@ -1,0 +1,1404 @@
+fileFormatVersion: 2
+guid: 0a5e33cfdeedd6847b2a2a643e3b7dca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4946198311224005258
+    second: roman_map_0
+  - first:
+      213: -5342220397463137112
+    second: roman_map_1
+  - first:
+      213: 7400010743554184360
+    second: roman_map_2
+  - first:
+      213: 1575131008060745069
+    second: roman_map_3
+  - first:
+      213: 2925032026758946660
+    second: roman_map_4
+  - first:
+      213: 6471024416159727159
+    second: roman_map_5
+  - first:
+      213: 423491780646084573
+    second: roman_map_6
+  - first:
+      213: 375364586953173913
+    second: roman_map_7
+  - first:
+      213: 2598109098730081851
+    second: roman_map_8
+  - first:
+      213: -5728513242299349994
+    second: roman_map_9
+  - first:
+      213: -6461904364928659714
+    second: roman_map_10
+  - first:
+      213: -8086992930378280892
+    second: roman_map_11
+  - first:
+      213: 1070111753335113375
+    second: roman_map_12
+  - first:
+      213: -4545702014486708095
+    second: roman_map_13
+  - first:
+      213: -5175658586228013493
+    second: roman_map_14
+  - first:
+      213: 6534385767014672292
+    second: roman_map_15
+  - first:
+      213: -5286035795917059416
+    second: roman_map_16
+  - first:
+      213: -7762555700436231808
+    second: roman_map_17
+  - first:
+      213: -6210270087201993110
+    second: roman_map_18
+  - first:
+      213: -7552351156092129125
+    second: roman_map_19
+  - first:
+      213: -5744643801175725988
+    second: roman_map_20
+  - first:
+      213: 5749944782560076849
+    second: roman_map_21
+  - first:
+      213: -1679652562709552200
+    second: roman_map_22
+  - first:
+      213: 3076139297407211348
+    second: roman_map_23
+  - first:
+      213: 6947969251003446155
+    second: roman_map_24
+  - first:
+      213: -6829736856039015316
+    second: roman_map_25
+  - first:
+      213: -848449803319089808
+    second: roman_map_26
+  - first:
+      213: -8184359097832836972
+    second: roman_map_27
+  - first:
+      213: -468422372759355279
+    second: roman_map_28
+  - first:
+      213: 2356883395156610298
+    second: roman_map_29
+  - first:
+      213: 2883390791000354092
+    second: roman_map_30
+  - first:
+      213: 8145018123075711760
+    second: roman_map_31
+  - first:
+      213: -2936788063107622039
+    second: roman_map_32
+  - first:
+      213: 7911223636622988015
+    second: roman_map_33
+  - first:
+      213: 4663781627587849031
+    second: roman_map_34
+  - first:
+      213: 1302176360388668597
+    second: roman_map_35
+  - first:
+      213: 1177225743064546291
+    second: roman_map_36
+  - first:
+      213: -614160200536417205
+    second: roman_map_37
+  - first:
+      213: 8170560121832803563
+    second: roman_map_38
+  - first:
+      213: -1200865828162357285
+    second: roman_map_39
+  - first:
+      213: -6236592244097101878
+    second: roman_map_40
+  - first:
+      213: 2193505886635228915
+    second: roman_map_41
+  - first:
+      213: -2577350891689310713
+    second: roman_map_42
+  - first:
+      213: 4713017304044769770
+    second: roman_map_43
+  - first:
+      213: 8004211232228805544
+    second: roman_map_44
+  - first:
+      213: -3022336419360109610
+    second: roman_map_45
+  - first:
+      213: -480766782456050968
+    second: roman_map_46
+  - first:
+      213: 4304070413084989516
+    second: roman_map_47
+  - first:
+      213: 4744910633898859947
+    second: roman_map_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: roman_map_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 254
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d2bde87d29b5bb0800000000000000
+      internalID: -4946198311224005258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_1
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 254
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a41d515ade9cd5b0800000000000000
+      internalID: -5342220397463137112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_2
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 254
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a41f97709e12b660800000000000000
+      internalID: 7400010743554184360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_3
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 255
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65e9227e4dfbd510800000000000000
+      internalID: 1575131008060745069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_4
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 255
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f9b9f712dc79820800000000000000
+      internalID: 2925032026758946660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_5
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 254
+        width: 39
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e741aeb62bdc950800000000000000
+      internalID: 6471024416159727159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_6
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 256
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf15bed78b80e500800000000000000
+      internalID: 423491780646084573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_7
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 256
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bea926a10953500800000000000000
+      internalID: 375364586953173913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_8
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 255
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e448db5765e0420800000000000000
+      internalID: 2598109098730081851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_9
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 246
+        width: 24
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61440ad9e8b3080b0800000000000000
+      internalID: -5728513242299349994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_10
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 202
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe81eb7734b256a0800000000000000
+      internalID: -6461904364928659714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_11
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 201
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44015bbc6ca35cf80800000000000000
+      internalID: -8086992930378280892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_12
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 201
+        width: 36
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f96828f48fcc9de00800000000000000
+      internalID: 1070111753335113375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_13
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 202
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1800ebb1a1c6ae0c0800000000000000
+      internalID: -4545702014486708095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_14
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 204
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46cd2900fd5c28b0800000000000000
+      internalID: -5175658586228013493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_15
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 203
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a727440c3dceaa50800000000000000
+      internalID: 6534385767014672292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_16
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 202
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa4d52437a34a6b0800000000000000
+      internalID: -5286035795917059416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_17
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 202
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089905ed7bcd54490800000000000000
+      internalID: -7762555700436231808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_18
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 198
+        width: 27
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e47155240b0d9a0800000000000000
+      internalID: -6210270087201993110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_19
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 198
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b903e1a33a8a03790800000000000000
+      internalID: -7552351156092129125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_20
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 198
+        width: 25
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5865c536ece640b0800000000000000
+      internalID: -5744643801175725988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_21
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 149
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134aa92b058ebcf40800000000000000
+      internalID: 5749944782560076849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_22
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 146
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b36f95b4eca0b8e0800000000000000
+      internalID: -1679652562709552200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_23
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 148
+        width: 53
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45793959464a0ba20800000000000000
+      internalID: 3076139297407211348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_24
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 146
+        width: 28
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83b56cc8352c6060800000000000000
+      internalID: 6947969251003446155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_25
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 147
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6cb662d386e731a0800000000000000
+      internalID: -6829736856039015316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_26
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 149
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0756a6f2663b934f0800000000000000
+      internalID: -848449803319089808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_27
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 146
+        width: 28
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490ff6b53c05b6e80800000000000000
+      internalID: -8184359097832836972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_28
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 150
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17045d27554df79f0800000000000000
+      internalID: -468422372759355279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_29
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 150
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc8359e5f455b020800000000000000
+      internalID: 2356883395156610298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_30
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 149
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d6536c5acd30820800000000000000
+      internalID: 2883390791000354092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_31
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 95
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013fb0b24dae80170800000000000000
+      internalID: 8145018123075711760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_32
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 95
+        width: 16
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bdcddf0de6e37d0800000000000000
+      internalID: -2936788063107622039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_33
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 94
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe256976bff4acd60800000000000000
+      internalID: 7911223636622988015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_34
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 96
+        width: 33
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bed563ea419b040800000000000000
+      internalID: 4663781627587849031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_35
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 95
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bca0e32082421210800000000000000
+      internalID: 1302176360388668597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_36
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 96
+        width: 58
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbbecb7398565010800000000000000
+      internalID: 1177225743064546291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_37
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 96
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c18d33d801a77f0800000000000000
+      internalID: -614160200536417205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_38
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 47
+        width: 59
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec01dd2429a36170800000000000000
+      internalID: 8170560121832803563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_39
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 47
+        width: 55
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd73a7944eaa55fe0800000000000000
+      internalID: -1200865828162357285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_40
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 46
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acfc2a9956c2379a0800000000000000
+      internalID: -6236592244097101878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_41
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 43
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fefe917bf5e07e10800000000000000
+      internalID: 2193505886635228915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_42
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 41
+        width: 58
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7068257f4096b3cd0800000000000000
+      internalID: -2577350891689310713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_43
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 41
+        width: 52
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae19bd37440086140800000000000000
+      internalID: 4713017304044769770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_44
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 2
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab803425bba41f60800000000000000
+      internalID: 8004211232228805544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_45
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 4
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db80542a018e06d0800000000000000
+      internalID: -3022336419360109610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_46
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 3
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea46e79829f359f0800000000000000
+      internalID: -480766782456050968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_47
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 3
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48133c9c312bbb30800000000000000
+      internalID: 4304070413084989516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_map_48
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 4
+        width: 40
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: badd388f41f49d140800000000000000
+      internalID: 4744910633898859947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      roman_map_0: -4946198311224005258
+      roman_map_1: -5342220397463137112
+      roman_map_10: -6461904364928659714
+      roman_map_11: -8086992930378280892
+      roman_map_12: 1070111753335113375
+      roman_map_13: -4545702014486708095
+      roman_map_14: -5175658586228013493
+      roman_map_15: 6534385767014672292
+      roman_map_16: -5286035795917059416
+      roman_map_17: -7762555700436231808
+      roman_map_18: -6210270087201993110
+      roman_map_19: -7552351156092129125
+      roman_map_2: 7400010743554184360
+      roman_map_20: -5744643801175725988
+      roman_map_21: 5749944782560076849
+      roman_map_22: -1679652562709552200
+      roman_map_23: 3076139297407211348
+      roman_map_24: 6947969251003446155
+      roman_map_25: -6829736856039015316
+      roman_map_26: -848449803319089808
+      roman_map_27: -8184359097832836972
+      roman_map_28: -468422372759355279
+      roman_map_29: 2356883395156610298
+      roman_map_3: 1575131008060745069
+      roman_map_30: 2883390791000354092
+      roman_map_31: 8145018123075711760
+      roman_map_32: -2936788063107622039
+      roman_map_33: 7911223636622988015
+      roman_map_34: 4663781627587849031
+      roman_map_35: 1302176360388668597
+      roman_map_36: 1177225743064546291
+      roman_map_37: -614160200536417205
+      roman_map_38: 8170560121832803563
+      roman_map_39: -1200865828162357285
+      roman_map_4: 2925032026758946660
+      roman_map_40: -6236592244097101878
+      roman_map_41: 2193505886635228915
+      roman_map_42: -2577350891689310713
+      roman_map_43: 4713017304044769770
+      roman_map_44: 8004211232228805544
+      roman_map_45: -3022336419360109610
+      roman_map_46: -480766782456050968
+      roman_map_47: 4304070413084989516
+      roman_map_48: 4744910633898859947
+      roman_map_5: 6471024416159727159
+      roman_map_6: 423491780646084573
+      roman_map_7: 375364586953173913
+      roman_map_8: 2598109098730081851
+      roman_map_9: -5728513242299349994
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
